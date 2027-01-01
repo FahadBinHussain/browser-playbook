@@ -50,7 +50,7 @@ the expensive exploration happens once.
 ### 1. Read the playbook before acting
 
 Check `.claude/playbooks/<domain>.md` in the project (e.g.
-`.claude/playbooks/example.odoo.com.md`). If writing a
+`.claude/playbooks/kingswell-stratos-capital-fzco.odoo.com.md`). If writing a
 brief for a browser worker, paste the relevant playbook sections INTO the
 brief — the worker must not re-discover known facts.
 
